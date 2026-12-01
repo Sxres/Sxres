@@ -1,4 +1,4 @@
-<img src="./assets/mountains.svg" width="100%" alt="Pixel art of Mount Rundle reflected in the Vermilion Lakes, Banff, Alberta.">
+<img src="./assets/banner.gif" width="100%" alt="Animated generative dot and pixel pattern in forest and sage green on a light gray background.">
 
 <p>
   Hello!!! Thanks for checking out my github page :D. I'm currently doing AI research at Durham College's AI Hub. Below is my current dev stack as well as my portfolio and linkedin if you want to check those out as well!  
